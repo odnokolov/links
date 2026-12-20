@@ -53,8 +53,23 @@ for x in data:
         media='<img src="sumo.webp" alt="Иллюстрация к выпуску о робосумо. Синий и чёрный роботы на ринге">'
         action='<a class="btn" href="#story">Читать разбор ↓</a>'
     body=f"""<section class="hero"><div><small>{x['topic']} · {label(x)}</small><h1>{title}</h1><strong>{name}</strong><p>{intro}</p>{action}</div>{media}</section>"""
-    article=''.join(f'<h2>{h(q)}</h2><p>{h(a)}</p>' for q,a in zip(x['qa'][::2],x['qa'][1::2]))
+    article=''
+    moments=x.get('moments',['']*(len(x['qa'])//2))
+    assert len(moments)*2==len(x['qa'])
+    for i,(q,a) in enumerate(zip(x['qa'][::2],x['qa'][1::2])):
+        article+=f'<section id="part-{i+1}"><h2>{h(q)}</h2>'
+        article+=''.join(f'<p>{h(para)}</p>' for para in a.split('\n\n'))
+        stamp=moments[i]
+        if stamp and vid:
+            assert stamp in dict(x['chapters']), (slug,stamp)
+            m,s=map(int,stamp.split(':'))
+            article+=f'<a class="moment" href="{watch}&amp;t={m*60+s}s">▶ {stamp} · Смотреть фрагмент</a>'
+        article+='</section>'
+    schema['inLanguage']='ru'
+    schema['articleBody']='\n\n'.join(x['qa'])
+    schema['mainEntityOfPage']=url+path
     if slug=='khovanskiy':
+        article+='<p><a href="https://robofinist.ru/event/robot/view/id/7535">Наш с Антоном Кобаком проект Mech_Arm на первом «РобоФинисте» ↗</a></p>'
         article+='<a href="https://robofinist.ru/festival">Сайт фестиваля «РобоФинист» ↗</a>'
     aside=''
     if x['chapters'] and vid:
@@ -68,7 +83,24 @@ for x in data:
             aside+=f'<a href="{watch}&amp;t={sec}s"><time>{stamp}</time>{h(text)}</a>'
         aside+='</aside>'
     body+=f'<section id="story"><article>{article}</article>{aside}</section>'
-    other=sorted([y for y in data if y!=x],key=lambda y:(y['topic']!=x['topic'],y['slug'] not in ['robofinist','khovanskiy']))
+    # Give readers an onward route by subject, then fall back to the same category.
+    related={
+        'khovanskiy':['robofinist','filippov','kobak'],
+        'filippov':['khovanskiy','robofinist','what-is-a-robot'],
+        'humanoid-robots':['china','podkapaev','what-is-a-robot'],
+        'gaiduk':['podkapaev','sidorenko','vyborov'],
+        'korolkov':['humanoid-robots','vyborov','kobak'],
+        'kobak':['vyborov','sidorenko','balatskiy'],
+        'vyborov':['sidorenko','kobak','gaiduk'],
+        'china':['humanoid-robots','gaiduk','balatskiy'],
+        'madcheese':['robofinist','khovanskiy','filippov'],
+        'what-is-a-robot':['humanoid-robots','filippov','china'],
+        'robofinist':['khovanskiy','madcheese','filippov'],
+        'balatskiy':['podkapaev','vyborov','korolkov'],
+        'sidorenko':['vyborov','kobak','gaiduk'],
+        'podkapaev':['balatskiy','gaiduk','humanoid-robots']
+    }.get(slug,[])
+    other=sorted((y for y in data if y!=x),key=lambda y:related.index(y['slug']) if y['slug'] in related else 3+int(y['topic']!=x['topic']))
     body+='<h2>Смотрите также</h2><div class="grid">'+''.join(card(y,'../') for y in other[:3])+'</div>'
     page(path,x['title']+' — '+x['guest'],x['intro'],thumb(x),body,schema)
 body='<small>Илья Одноколов / Видеоподкаст</small><h1>Технологии в деле</h1><p>Разговоры с инженерами, предпринимателями и преподавателями. Репортажи с заводов, выставок и соревнований.</p>'
