@@ -48,6 +48,8 @@ for x in data:
         schema['video']={'@type':'VideoObject','name':x['title'],'thumbnailUrl':thumb(x),'uploadDate':x['date'],'duration':x['duration'],'embedUrl':embed,'description':x['intro']}
         media=f'<iframe title="{title}" src="{embed}" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>'
         action=f'<a class="btn" href="{watch}">▶ Смотреть на YouTube</a>'
+        if slug=='khovanskiy':
+            action=f'<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px"><a class="btn" href="https://youtu.be/{vid}">▶ Смотреть видео</a><a href="#story">Читать разбор ↓</a></div>'
     else:
         assert (root/path/'sumo.webp').is_file()
         media='<img src="sumo.webp" alt="Иллюстрация к выпуску о робосумо. Синий и чёрный роботы на ринге">'
