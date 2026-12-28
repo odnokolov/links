@@ -63,20 +63,18 @@ def generate(base,data,author,photos,series):
         selected.append(f"""<a class="entry" href="{h(e['url'])}"><small>{topic}</small><div><b>{h(e['title'])}</b><span>{h(e['source'])} · {e['date']}</span></div><i class="arrow">↗</i></a>""")
     short=json.loads(Path('site/short.json').read_text())
     channels=[]
-    icons=[]
     profiles=[]
     for name,key,image,subtitle in json.loads(Path('site/social.json').read_text()):
         url=short.get(key,key)
         assert url.startswith('https://') and url not in profiles
         profiles.append(url)
         label=h(name)
-        icons.append(f'<a href="{h(url)}" title="{label}" aria-label="{label}"><img src="{image}" width="32" height="32" alt=""></a>')
         star='*' if name=='Instagram' else ''
         channels.append(f'<a href="{h(url)}"><img src="../{image}" width="38" height="38" alt=""><span>{label}{star}<small>{h(subtitle)}</small></span><i aria-hidden="true">↗</i></a>')
     write('links/','Илья Одноколов — все соцсети и выпуски подкаста','Где смотреть и слушать «Технологии в деле», читать статьи и следить за новыми выпусками.',
           template('links',channels=''.join(channels)),{'@type':'CollectionPage','mainEntity':{'@type':'ItemList','itemListElement':[
               {'@type':'ListItem','position':i,'url':url} for i,url in enumerate([base+'podcasts/',*profiles,base+'media/'],1)]}})
-    home=template('home',icons=''.join(icons),count=len(data),total=len(media),cards=''.join(cards),selected=''.join(selected))
+    home=template('home',count=len(data),total=len(media),cards=''.join(cards),selected=''.join(selected))
     person=dict(author,image=base+'assets/ilya.jpg',knowsAbout=['Промышленная робототехника','Искусственный интеллект','Цифровые двойники'])
     write('','Илья Одноколов — робототехника и искусственный интеллект','Илья Одноколов о внедрении роботов на производстве. Подкаст «Технологии в деле», авторские статьи и выступления.',home,{'@type':'ProfilePage','mainEntity':person,'about':series})
     years=''.join(f'<option>{y}</option>' for y in sorted({m['date'][-4:] for m in media},reverse=True))
