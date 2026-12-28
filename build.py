@@ -1,5 +1,6 @@
 """Rebuild static podcast pages from the editorial catalogue (Python 3)."""
 from pathlib import Path
+from knowledge import build_knowledge, SECTIONS, GUIDE
 from site_pages import generate, preview
 import json,re,html
 from datetime import datetime
@@ -42,12 +43,12 @@ def page(path,title,desc,pic,body,schema,section='podcasts/'):
     (dest/'index.html').write_text(f"""<!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{h(title)} | Технологии в деле</title><link rel="canonical" href="{base+route}">
-<meta property="og:type" content="{'article' if path else 'website'}"><meta property="og:locale" content="ru_RU"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="{'article' if schema.get('@type')=='Article' else 'website'}"><meta property="og:locale" content="ru_RU"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="{h(desc)}"><meta property="og:image" content="{pic}"><meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{base+route}">
 <link rel="icon" href="{p}favicon.svg"><link rel="stylesheet" href="{p}podcasts/style.css">
 <script type="application/ld+json">{json.dumps(schema,ensure_ascii=False).replace('<','&lt;')}</script>{preview}</head>
 <body><header><a href="{p}"><i>▮▮▮</i> Технологии в деле</a><a href="{p}podcasts/">Все выпуски</a></header>
-<main>{body}</main><footer><a href="{p}">Илья Одноколов</a><a href="{p}topics/">Темы</a><a href="{p}links/">Все ссылки</a></footer></body></html>""")
+<main>{body}</main><footer><a href="{p}">Илья Одноколов</a><a href="{p}knowledge/">База знаний</a><a href="{p}topics/">Темы</a><a href="{p}links/">Все ссылки</a></footer></body></html>""")
 author={'@type':'Person','@id':base+'#person','name':'Илья Одноколов','url':base,'sameAs':['https://vc.ru/odnokolov','https://t.me/ilyaodnokolov','https://www.youtube.com/channel/UCBYttGIWOsYk2M9QT9qRi2g']}
 series={'@type':'PodcastSeries','@id':url+'#series','name':'Технологии в деле','url':url,'author':author,'inLanguage':'ru','sameAs':[album]}
 episodes=[]
@@ -81,6 +82,8 @@ for x in data:
         action='<a class="btn" href="#story">Читать разбор ↓</a>'
     body=f"""<section class="hero"><div><small>{x['topic']} · {label(x)}</small><h1>{title}</h1><strong>{name}</strong><p>{intro}</p>{action}</div>{media}</section>"""
     body+=chips('../../',slug)
+    body+='<details><summary>Вопросы выпуска</summary>'+''.join(
+        f'<a class="listing" href="#part-{i}">{h(q)}</a>' for i,q in enumerate(x['qa'][::2],1))+'</details>'
     article=''
     moments=x.get('moments',['']*(len(x['qa'])//2))
     assert len(moments)*2==len(x['qa'])
@@ -135,6 +138,8 @@ for x in data:
         'podkapaev':['balatskiy','gaiduk','humanoid-robots']
     }.get(slug,[])
     other=sorted((y for y in data if y!=x),key=lambda y:related.index(y['slug']) if y['slug'] in related else 3+int(y['topic']!=x['topic']))
+    if any(entry[0]==slug for entry in SECTIONS):
+        body+=f'<section class="guide"><small>Практикум</small><h2><a href="../../knowledge/robot-shift/">{GUIDE} →</a></h2></section>'
     body+='<h2>Смотрите также</h2><div class="grid">'+''.join(card(y,'../') for y in other[:3])+'</div>'
     page(path,x['title']+' — '+x['guest'],x['intro'],thumb(x),body,schema)
 body='<small>Илья Одноколов / Видеоподкаст</small><h1>Технологии в деле</h1><p>Разговоры с инженерами, предпринимателями и преподавателями. Репортажи с заводов, выставок и соревнований.</p>'
@@ -143,7 +148,7 @@ for e in index:
     e['tags']=[t['title'] for t in topics.values() if e['slug'] in t['episodes']]
 publications=json.loads(Path('site/media.json').read_text())
 payload=json.dumps(dict(items=index,media=publications),ensure_ascii=False).replace('<',r'\u003c')
-body+=f"""<div class="actions">{audio}<a href="../topics/">Все темы →</a></div>
+body+=f"""<div class="actions">{audio}<a href="../knowledge/">База знаний →</a><a href="../topics/">Все темы →</a></div>
 {chips('../')}
 <div id="lookup" hidden><label for="search">Поиск по выпускам и публикациям</label>
 <input type="search" id="search" placeholder="Например, гуманоиды или ИИ" autocomplete="off">
@@ -195,6 +200,7 @@ for key,target in short.items():
 <title>Перейти · Технологии в деле</title><link rel="stylesheet" href="../podcasts/style.css"></head>
 <body><main><h1>Технологии в деле</h1><a href="{href}">Перейти →</a></main></body></html>""")
 links.append(base+'links/')
+build_knowledge(data,base,author,page,links,seconds)
 Path('dist/sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+u+'</loc></url>\n' for u in links)+'</urlset>')
 
 # Local production sheet, excluded from the public Pages artifact.

@@ -59,3 +59,20 @@ for e in json.loads(Path('episodes.json').read_text()):
         stamp_sec=sum(int(n)*60**i for i,n in enumerate(reversed(stamp.split(':'))))
         assert stamp_sec<duration and f'&amp;t={stamp_sec}s"' in body,(e['slug'],stamp)
 print(len(pages),'pages;',len(refs),'references;',sum(ref.startswith(base) for _,ref in refs),'local references verified')
+
+# Every published answer must remain addressable from the knowledge index.
+knowledge = pages[base+'knowledge/'].read_text()
+expected = [f"../podcasts/{e['slug']}/#part-{i}"
+            for e in json.loads(Path('episodes.json').read_text()) if e['id']
+            for i in range(1,len(e['qa'])//2+1)]
+assert sorted(re.findall(r'href="(\.\./podcasts/[^"]+/#part-\d+)"',knowledge)) == sorted(expected)
+for url in locs:
+    assert not re.search(r'<meta[^>]+noindex',pages[url].read_text(),re.I),url
+print(len(expected),'knowledge links verified;',len(locs),'canonical URLs')
+from urllib.robotparser import RobotFileParser
+policy = RobotFileParser()
+policy.parse((root/'robots.txt').read_text().splitlines())
+for bot in ('Googlebot','YandexBot','Bingbot','OAI-SearchBot','ChatGPT-User','PerplexityBot'):
+    for address in locs:
+        assert policy.can_fetch(bot,address),(bot,address)
+print('robots.txt allows search access to all sitemap pages')
