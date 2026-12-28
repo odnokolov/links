@@ -1,0 +1,394 @@
+[
+  {
+    "date": "25.12.2026",
+    "source": "Ведомости",
+    "title": "Российские компании начнут активнее развивать бренд работодателя в 2027 году",
+    "url": "https://www.vedomosti.ru/ideas/trends/articles/2026/12/25/1417622-razvivat-brend-rabotodatelya",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "23.12.2026",
+    "source": "Алиса и роботы",
+    "title": "Роботы в 2026 году. Итоги года и прогнозы развития",
+    "url": "https://www.youtube.com/watch?v=WRUTln1sOyQ",
+    "role": "Прямой эфир с Алисой Конюховской",
+    "category": "Эфиры"
+  },
+  {
+    "date": "23.12.2026",
+    "source": "RB.ru",
+    "title": "«Газпром нефть» объявила о переходе промышленности к агентной экономике",
+    "url": "https://rb.ru/news/gazprom-neft-obyavila-o-perehode-promyshlennosti-k-agentnoj-ekonomike-ii-koordiniruet-proizvodstvo-i-postavki/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "13.12.2026",
+    "source": "vc.ru",
+    "title": "Что должен показать гуманоид на складе до покупки?",
+    "url": "https://vc.ru/odnokolov/3318107-gumanoidy-na-sklade-chto-vazhno-znat-pered-pokupkoy-robota",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "07.12.2026",
+    "source": "178.ru",
+    "title": "В Кронштадте назвали победителей хакатона ROS Humanoid Day",
+    "url": "https://178.ru/text/world/2026/12/07/76815702/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "29.11.2026",
+    "source": "vc.ru",
+    "title": "Как понять, что технология станет востребованной: разговор с Михаилом Корольковым",
+    "url": "https://vc.ru/odnokolov/3286836-kak-opredelit-vostrebovannost-tehnologij",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "16.11.2026",
+    "source": "vc.ru",
+    "title": "Как понять, что роботу действительно найдётся работа: разговор с Антоном Кобаком",
+    "url": "https://vc.ru/tech/3259619-kak-vybrat-robota-dlya-proizvodstva",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "05.11.2026",
+    "source": "TelecomDaily",
+    "title": "Исследование: старшеклассники об ИИ-трансформации будущего",
+    "url": "https://telecomdaily.ru/news/2026/11/05/issledovanie-starsheklassniki-ob-ii-transformacii-budushchego",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "02.11.2026",
+    "source": "vc.ru",
+    "title": "Зачем считать спрос до разработки робота: разговор с Сергеем Выборовым",
+    "url": "https://vc.ru/odnokolov/3230938-spros-na-robotov-v-neftegaze-intervyu-s-sergeem-vyborovym",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "25.10.2026",
+    "source": "vc.ru",
+    "title": "Что остаётся после боя «Битвы роботов»: разговор с командой «Гурманы»",
+    "url": "https://vc.ru/odnokolov/3215655-bitva-robotov-komanda-gurmany-i-robot-madcheese",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "21.10.2026",
+    "source": "Энергия+",
+    "title": "Снег не помеха: промышленных роботов научили находить дорогу в условиях Крайнего Севера",
+    "url": "https://e-plus.media/news/sneg-ne-pomeha-promyshlennyh-robotov-nauchili-nahodit-dorogu-v-usloviyah-krajnego-severa/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "20.10.2026",
+    "source": "ТАСС",
+    "title": "«Газпром нефть» и «Татнефть» могут расширить использование роботов в энергетике",
+    "url": "https://tass.ru/ekonomika/28232613",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "20.10.2026",
+    "source": "CRP",
+    "title": "«Газпром нефть» и «Татнефть» могут расширить использование роботов в энергетике",
+    "url": "https://crp.gov.ru/news/gazprom-neft-i-tatneft-mogut-rasshirit-ispolzovanie-robotov-v-energetike/",
+    "role": "Также опубликовано ТАСС",
+    "category": "В СМИ"
+  },
+  {
+    "date": "19.10.2026",
+    "source": "Фонтанка",
+    "title": "Студенты петербургского Политеха разработали алгоритмы машинного зрения для арктических роботов",
+    "url": "https://www.fontanka.ru/2026/10/19/76710633/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "19.10.2026",
+    "source": "178.ru",
+    "title": "Студенты Политеха создали зрение для арктических роботов",
+    "url": "https://178.ru/text/world/2026/10/19/76710980/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "14.10.2026",
+    "source": "СнабТех’26",
+    "title": "Бизнес-завтрак о промышленной роботизации",
+    "url": "https://vk.ru/wall-225357849_241",
+    "role": "Спикер",
+    "category": "Мероприятия"
+  },
+  {
+    "date": "12.10.2026",
+    "source": "vc.ru",
+    "title": "Чат-бот, дрон или кофемашина: где заканчивается автоматизация и начинается робот",
+    "url": "https://vc.ru/odnokolov/3191002-chto-takoe-robot-otlichie-ot-avtomatizatsii",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "06.10.2026",
+    "source": "vc.ru",
+    "title": "Кто выбирает роботов для производства: разговор с Виктором Балацким — аналитиком в робототехнике",
+    "url": "https://vc.ru/tech/3177351-vybor-robotov-dlya-proizvodstva-intervyu-s-analitikom-viktorom-balackim",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "05.10.2026",
+    "source": "Деловой Петербург",
+    "title": "Почти как люди: бизнес в Петербурге не спешит тратиться на андроидов",
+    "url": "https://www.dp.ru/a/2026/10/05/na-gorizonte-pjati-let-biznes",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "29.09.2026",
+    "source": "vc.ru",
+    "title": "Робот — ещё не продукт: что происходит после удачного испытания",
+    "url": "https://vc.ru/odnokolov/3164366-robotizatsiya-v-logistike",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "28.09.2026",
+    "source": "ИММиТ СПбПУ",
+    "title": "В ИММиТ открылась магистерская программа «Робототехника» от «Газпром нефти»",
+    "url": "https://immit.spbstu.ru/news/v_immit_otkrylas_magisterskaya_programma_robototehnika_ot_gazprom_nefti/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "25.09.2026",
+    "source": "vc.ru",
+    "title": "Какие роботы действительно нужны нефтегазовой отрасли: мой взгляд на первый дайджест ОЦКР",
+    "url": "https://vc.ru/tech/3155511-roboty-v-neftegazovoj-otrasli",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "25.09.2026",
+    "source": "СПбПУ",
+    "title": "В Политехе появилась шестая магистерская программа «Газпром нефти» — по робототехнике",
+    "url": "https://www.spbstu.ru/media/news/education/v-politekhe-poyavilas-shestaya-magisterskaya-programma-gazprom-nefti-po-robototekhnike/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "22.09.2026",
+    "source": "vc.ru",
+    "title": "Купить робота недостаточно: что нужно сделать, чтобы он заработал на производстве",
+    "url": "https://vc.ru/tech/3148145-kak-vnedrit-robota-na-proizvodstve",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "Осень 2026",
+    "source": "СнабТех’26 / Китай",
+    "title": "Что нужно сделать, чтобы робот заработал на производстве?",
+    "url": "https://tenchat.ru/4994810",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "27.08.2026",
+    "source": "СнабТех’26",
+    "title": "Роботы вместо людей. Что уже работает на производстве в 2026 году",
+    "url": "https://itctraining.ru/news/biznes_shkola_itc_group_prinyala_uchastie_v_vebinare_roboty_vmesto_lyudey/",
+    "role": "Вебинар с Алисой Конюховской",
+    "category": "Эфиры"
+  },
+  {
+    "date": "13.08.2026",
+    "source": "СтройТех’26",
+    "title": "Отраслевой форум в Кронштадте",
+    "url": "https://rgud.ru/press-releases/tekhnologicheskiy-perekhod-v-stroitelstve/",
+    "role": "Спикер",
+    "category": "Мероприятия"
+  },
+  {
+    "date": "20.07.2026",
+    "source": "НОЦ ИТ и БА",
+    "title": "Набор на магистерскую программу «Робототехника»",
+    "url": "https://gpnit.spbstu.ru/news/noc_it_i_ba_gazprom_nefti_otkryvaet_nabor_na_novuyu_korporativnuyu_magisterskuyu_programmu_robototehnika/",
+    "role": "Комментарий",
+    "category": "В СМИ"
+  },
+  {
+    "date": "13.07.2026",
+    "source": "CNews",
+    "title": "Wildberries ищет китайские механические руки с чувствительными пальцами для человекообразных роботов на складах",
+    "url": "https://biz.cnews.ru/news/top/2026-07-13_wildberries_zakupaet_kitajskie",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "02.03.2026",
+    "source": "Фонтанка",
+    "title": "В России вступил в силу первый ГОСТ для роботов нефтегазовой отрасли",
+    "url": "https://www.fontanka.ru/2026/03/02/76290342/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "02.03.2026",
+    "source": "Деловой Петербург",
+    "title": "В СССР такого не было: роботы для нефтяников получили свой первый ГОСТ",
+    "url": "https://www.dp.ru/a/2026/03/02/v-sssr-takogo-ne-bilo-roboti",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "02.03.2026",
+    "source": "Neftegaz.RU",
+    "title": "В России вступил в силу первый отраслевой ГОСТ для робототехники в нефтегазе",
+    "url": "https://neftegaz.ru/news/gosreg/917061-v-rossii-vstupil-v-silu-pervyy-otraslevoy-gost-dlya-robototekhniki-v-neftegaze/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "09.02.2026",
+    "source": "Энергия+",
+    "title": "От складов до лабораторий: в России растет спрос на гуманоидных роботов в промышленности",
+    "url": "https://e-plus.media/news/ot-skladov-do-laboratorij-v-rossii-rastet-spros-na-gumanoidnyh-robotov-v-promyshlennosti/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "06.02.2026",
+    "source": "ComNews",
+    "title": "Почему компании влюбляются в гуманоидов, но женятся на манипуляторах",
+    "url": "https://www.comnews.ru/content/243672/2026-02-06/2026-w06/1013/pochemu-kompanii-vlyublyayutsya-gumanoidov-no-zhenyatsya-manipulyatorakh",
+    "role": "",
+    "category": "Статьи"
+  },
+  {
+    "date": "06.02.2026",
+    "source": "Индустриальные инновации",
+    "title": "Большие перемены. Новая эра человекоподобных машин в промышленности",
+    "url": "https://ict.moscow/analytics/bolshie-peremeny-novaia-era-chelovekopodobnykh-mashin-v-promyshlennosti/",
+    "role": "Соавтор исследования",
+    "category": "Исследования"
+  },
+  {
+    "date": "06.02.2026",
+    "source": "ТАСС",
+    "title": "Российские компании предложили консолидировать заказ робототехники",
+    "url": "https://tass.ru/ekonomika/26369483",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "06.02.2026",
+    "source": "ComNews",
+    "title": "Российские промышленные гиганты призывают к консолидированному заказу на гуманоидных роботов",
+    "url": "https://www.comnews.ru/digital-economy/content/243700/2026-02-06/2026-w06/1012/rossiyskie-promyshlennye-giganty-prizyvayut-k-konsolidirovannomu-zakazu-gumanoidnykh-robotov",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "06.02.2026",
+    "source": "Фонтанка",
+    "title": "Крупный бизнес предложил объединить заказы на промышленных роботов",
+    "url": "https://www.fontanka.ru/2026/02/06/76252947",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "2026",
+    "source": "RB.ru",
+    "title": "К 2029-му гуманоиды могут занять 10% складов в России: рынок антропоморфных роботов растёт на 44% в год",
+    "url": "https://rb.ru/news/k-2029-mu-gumanoidy-mogut-zanyat-10-skladov-v-rossii-rynok-antropomorfnyh-robotov-rastyot-na-44-v-god/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "2026",
+    "source": "Энергия+",
+    "title": "Карьерная карта — 2050",
+    "url": "https://e-plus.media/specprojects/profkarta-2050/",
+    "role": "Комментарий для спецпроекта",
+    "category": "В СМИ"
+  },
+  {
+    "date": "Декабрь 2025",
+    "source": "Нефть. Газ. Новации",
+    "title": "Роботизация нефтегазового производства. Системный подход «Газпром нефти»",
+    "url": "https://neft-gaz-novacii.ru/ru/archive/136-2025/2498--12-300-2025-",
+    "role": "В соавторстве с А. В. Сабецким",
+    "category": "Статьи"
+  },
+  {
+    "date": "17.11.2025",
+    "source": "СПбПУ",
+    "title": "Видение цифровых двойников",
+    "url": "https://www.spbstu.ru/media/news/nauka_i_innovatsii/eksperty-politekha-i-gazprom-nefti-obsudili-strategiyu-vnedreniya-ii-i-tsifrovykh-dvoynikov-v-tek/",
+    "role": "Панельная дискуссия · Интегрированные цифровые двойники 2025",
+    "category": "Мероприятия"
+  },
+  {
+    "date": "29.10.2025",
+    "source": "Путь ИТ-самурая",
+    "title": "Цифровой и физический миры. Как ИТ-директору стать главным по внедрению промышленных роботов",
+    "url": "https://www.comnews-conferences.ru/ru/conference/it-samurai",
+    "role": "Доклад",
+    "category": "Мероприятия"
+  },
+  {
+    "date": "11.04.2024",
+    "source": "Открытые инновации",
+    "title": "Цифровизация поскважинно. Решения нефтяной отрасли",
+    "url": "https://openinnovations.ru/speakers/ilxq-odnokolov",
+    "role": "Участник сессии",
+    "category": "Мероприятия"
+  },
+  {
+    "date": "20.02.2024",
+    "source": "Энергия+",
+    "title": "Спутник студента: зачем молодые ученые запускают на орбиту космические аппараты…",
+    "url": "https://e-plus.media/technologies/sputnik-studenta-zachem-molodye-uchenye-zapuskayut-na-orbitu-kosmicheskie-apparaty-i-kakuyu-polzu-oni-prinosyat-energetike/",
+    "role": "",
+    "category": "В СМИ"
+  },
+  {
+    "date": "29.11.2023",
+    "source": "III Конгресс молодых учёных",
+    "title": "Венчурные инвестиции и иные инструменты поддержки наукоёмкого бизнеса в России",
+    "url": "https://roscongress.org/speakers/odnokolov-ilya/",
+    "role": "Спикер",
+    "category": "Мероприятия"
+  },
+  {
+    "date": "23.11.2023",
+    "source": "InnoIndustry",
+    "title": "Питч-сессия стартапов",
+    "url": "https://innoindustry.pro/pitch",
+    "role": "Эксперт",
+    "category": "Мероприятия"
+  },
+  {
+    "date": "24–25.05.2023",
+    "source": "Сколково",
+    "title": "Startup Village 2023",
+    "url": "https://startupvillage2023.storage.yandexcloud.net/program/sessions_ru.pdf",
+    "role": "Спикер · Программа PDF",
+    "category": "Мероприятия"
+  },
+  {
+    "date": "17–18.03.2022",
+    "source": "Форум труда",
+    "title": "Санкт-Петербургский международный форум труда",
+    "url": "https://labourforum.ru/files/programma_mft_2022_ot_15_03_1.docx",
+    "role": "Участник · Программа DOCX",
+    "category": "Мероприятия"
+  }
+]

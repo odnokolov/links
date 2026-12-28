@@ -1,0 +1,83 @@
+{
+  "robotics": {
+    "title": "Робототехника",
+    "desc": "Как отличить робота от автомата? От первых соревнований до внедрения на заводе разбираем, какие задачи стоит поручать машинам и как измерять результат.",
+    "episodes": [
+      "robots-2026",
+      "what-is-a-robot",
+      "gaiduk",
+      "balatskiy",
+      "podkapaev",
+      "madcheese",
+      "china",
+      "robofinist",
+      "khovanskiy",
+      "humanoid-robots",
+      "kobak",
+      "vyborov",
+      "sidorenko",
+      "filippov"
+    ],
+    "media": [
+      "https://www.youtube.com/watch?v=WRUTln1sOyQ",
+      "https://vc.ru/tech/3148145-kak-vnedrit-robota-na-proizvodstve",
+      "https://neft-gaz-novacii.ru/ru/archive/136-2025/2498--12-300-2025-"
+    ]
+  },
+  "humanoids": {
+    "title": "Гуманоидные роботы",
+    "desc": "Когда складу нужен двуногий робот? Сравниваем работу на складе с испытаниями на футбольном поле и разбираем, что проверить до покупки.",
+    "episodes": [
+      "robots-2026",
+      "humanoid-robots",
+      "robofinist"
+    ],
+    "media": [
+      "https://vc.ru/odnokolov/3318107-gumanoidy-na-sklade-chto-vazhno-znat-pered-pokupkoy-robota",
+      "https://e-plus.media/news/ot-skladov-do-laboratorij-v-rossii-rastet-spros-na-gumanoidnyh-robotov-v-promyshlennosti/",
+      "https://www.comnews.ru/content/243672/2026-02-06/2026-w06/1013/pochemu-kompanii-vlyublyayutsya-gumanoidov-no-zhenyatsya-manipulyatorakh",
+      "https://rb.ru/news/k-2029-mu-gumanoidy-mogut-zanyat-10-skladov-v-rossii-rynok-antropomorfnyh-robotov-rastyot-na-44-v-god/"
+    ]
+  },
+  "ai": {
+    "title": "Искусственный интеллект",
+    "desc": "Можно ли доверить ИИ код для соревнований? Как оценить перспективы новой технологии? Два разговора и исследование о том, чего ждут от ИИ школьники.",
+    "episodes": [
+      "khovanskiy",
+      "korolkov"
+    ],
+    "media": [
+      "https://telecomdaily.ru/news/2026/11/05/issledovanie-starsheklassniki-ob-ii-transformacii-budushchego"
+    ]
+  },
+  "education": {
+    "title": "Инженерное образование",
+    "desc": "Как научить ребёнка проверять свои идеи и разбирать ошибки? Примеры из школьной мастерской, с ринга и с фестиваля «РобоФинист».",
+    "episodes": [
+      "filippov",
+      "khovanskiy",
+      "madcheese",
+      "robofinist"
+    ],
+    "media": [
+      "https://gpnit.spbstu.ru/news/noc_it_i_ba_gazprom_nefti_otkryvaet_nabor_na_novuyu_korporativnuyu_magisterskuyu_programmu_robototehnika/",
+      "https://telecomdaily.ru/news/2026/11/05/issledovanie-starsheklassniki-ob-ii-transformacii-budushchego"
+    ]
+  },
+  "business": {
+    "title": "Технологический бизнес",
+    "desc": "Что мешает продать работающего робота? Разговоры о первой продаже, проверке спроса и пути от прототипа до серийного продукта.",
+    "episodes": [
+      "robots-2026",
+      "kobak",
+      "vyborov",
+      "sidorenko",
+      "korolkov"
+    ],
+    "media": [
+      "https://vc.ru/odnokolov/3230938-spros-na-robotov-v-neftegaze-intervyu-s-sergeem-vyborovym",
+      "https://vc.ru/odnokolov/3286836-kak-opredelit-vostrebovannost-tehnologij",
+      "https://roscongress.org/speakers/odnokolov-ilya/"
+    ]
+  }
+}
