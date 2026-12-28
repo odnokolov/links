@@ -210,3 +210,6 @@ Path('QR.html').write_text(f"""<!doctype html><html lang="ru"><head><meta charse
 <link rel="stylesheet" href="dist/podcasts/style.css"></head><body><main><h1>QR-коды выпусков и площадок</h1>
 <p>Перед монтажом проверьте переход с телефона после публикации сайта. Сохраните белое поле вокруг кода.</p>
 <div class="grid">{''.join(sheet)}</div></main></body></html>""")
+
+from metrika_site import install
+install(links, base)
