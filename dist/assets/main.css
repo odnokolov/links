@@ -243,7 +243,7 @@ body.archive .hero{overflow:visible;z-index:4}
 .contact{width:min(90%,560px);margin:clamp(20px,4vw,48px) auto 40px}
 .identity,.channels a,.allshows,.articles{display:flex;align-items:center}
 .identity{gap:18px;margin-bottom:22px}
-.identity img{width:clamp(62px,18vw,94px);aspect-ratio:1;object-fit:cover;object-position:center 25%;border-radius:50%;border:2px solid var(--y);padding:3px}
+.identity img{width:clamp(62px,18vw,94px);height:auto;aspect-ratio:1;object-fit:cover;object-position:center 25%;border-radius:50%;border:2px solid var(--y);padding:3px}
 .identity small{font:700 clamp(10px,2.7vw,12px) M;letter-spacing:.15em;text-transform:uppercase;color:var(--y)}
 .identity h1{font:670 clamp(17px,5.25vw,32px)/1.2 U;letter-spacing:-.05em;margin:6px 0 0}
 .allshows,.articles{justify-content:space-between;font-weight:800;padding:15px 19px;border-radius:15px}

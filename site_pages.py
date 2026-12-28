@@ -2,6 +2,7 @@
 from pathlib import Path
 from html import escape as h
 import json
+from hashlib import sha256
 
 # Allow opening the generated HTML directly without a local web server.
 preview = """<script>
@@ -27,6 +28,7 @@ def template(name,**values):
 def generate(base,data,author,photos,series):
     media=json.loads(Path('site/media.json').read_text())
     assert len({m['url'] for m in media})==len(media)
+    css_version=sha256(Path('dist/assets/main.css').read_bytes()).hexdigest()[:12]
     def write(path,title,description,body,schema):
         root='../' if path else './'
         nav=template('nav',root=root)
@@ -44,7 +46,7 @@ def generate(base,data,author,photos,series):
 <meta property="og:type" content="website"><meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(description)}">
 <meta property="og:image" content="{base}assets/ilya.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{root}favicon.svg"><link rel="stylesheet" href="{root}assets/main.css">
+<link rel="icon" href="{root}favicon.svg"><link rel="stylesheet" href="{root}assets/main.css?v={css_version}">
 <script type="application/ld+json">{payload}</script><script defer src="{root}assets/main.js"></script>{preview}</head>
 <body class="{'archive' if path else 'homepage'}">{nav}{body}{footer}</body></html>""")
 
@@ -68,9 +70,9 @@ def generate(base,data,author,photos,series):
         assert url.startswith('https://') and url not in profiles
         profiles.append(url)
         label=h(name)
-        icons.append(f'<a href="{h(url)}" title="{label}" aria-label="{label}"><img src="{image}" alt=""></a>')
+        icons.append(f'<a href="{h(url)}" title="{label}" aria-label="{label}"><img src="{image}" width="32" height="32" alt=""></a>')
         star='*' if name=='Instagram' else ''
-        channels.append(f'<a href="{h(url)}"><img src="../{image}" alt=""><span>{label}{star}<small>{h(subtitle)}</small></span><i aria-hidden="true">↗</i></a>')
+        channels.append(f'<a href="{h(url)}"><img src="../{image}" width="38" height="38" alt=""><span>{label}{star}<small>{h(subtitle)}</small></span><i aria-hidden="true">↗</i></a>')
     write('links/','Илья Одноколов — все соцсети и выпуски подкаста','Где смотреть и слушать «Технологии в деле», читать статьи и следить за новыми выпусками.',
           template('links',channels=''.join(channels)),{'@type':'CollectionPage','mainEntity':{'@type':'ItemList','itemListElement':[
               {'@type':'ListItem','position':i,'url':url} for i,url in enumerate([base+'podcasts/',*profiles,base+'media/'],1)]}})
