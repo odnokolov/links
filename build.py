@@ -194,12 +194,7 @@ for key,target in short.items():
 <link rel="canonical" href="{canonical}">{local}<meta http-equiv="refresh" content="0;url={href}">
 <title>Перейти · Технологии в деле</title><link rel="stylesheet" href="../podcasts/style.css"></head>
 <body><main><h1>Технологии в деле</h1><a href="{href}">Перейти →</a></main></body></html>""")
-platforms={'podcasts/':'Все выпуски','audio/':'Яндекс Музыка','yt/':'YouTube','tg/':'Telegram',
-           'https://vkvideo.ru/@club241614947':'VK Видео','https://vc.ru/odnokolov':'vc.ru',
-           'https://set.ki/WhNJoVV':'Сетка','https://www.instagram.com/ilyaodnokolov':'Instagram','media/':'Публикации и выступления'}
-collection('links/','Технологии в деле','Выберите, где смотреть, слушать или читать.',
-           ''.join(row(path if path.startswith('https:') else '../'+path,name,'Открыть') for path,name in platforms.items()),
-           [path if path.startswith('https:') else base+path for path in platforms])
+links.append(base+'links/')
 Path('dist/sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+u+'</loc></url>\n' for u in links)+'</urlset>')
 
 # Local production sheet, excluded from the public Pages artifact.

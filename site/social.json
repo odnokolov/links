@@ -1,0 +1,9 @@
+[
+  ["Telegram", "tg", "icon-telegram.jpeg", "Анонсы и заметки"],
+  ["YouTube", "yt", "icon-youtube.png", "Выпуски и Shorts"],
+  ["VK Видео", "https://vkvideo.ru/@club241614947", "icon-vk-video.png", "Видео и клипы"],
+  ["Яндекс Музыка", "audio", "assets/music.svg", "Аудиоподкаст"],
+  ["vc.ru", "https://vc.ru/odnokolov", "icon-vcru.jpeg", "Авторские статьи"],
+  ["Сетка", "https://set.ki/WhNJoVV", "icon-setka.jpeg", "Профессиональный профиль"],
+  ["Instagram", "https://www.instagram.com/ilyaodnokolov", "icon-instagram.jpeg", "Reels и фотографии"]
+]
